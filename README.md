@@ -1,24 +1,14 @@
-<h1 align="center">Hi , I'm Muhammad Fauzan Avidiansyah <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=AI+ML+Engineer;Stay+hungry,+Stay+foolish;Be+yourself+and+never+surrender"></a>
-</p>
+<h1 align="center">Muhammad Fauzan Avidiansyah</h1>
+<p align="center"><sub>AI/ML Engineer</sub></p>
 
 <p align="center">
-	<a href="mailto:fauzanavidian2@gmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
-	<a href="https://github.com/Fauzanavidian"><img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/muhammad-fauzan-avidiansyah/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://fauzanavidian.my.id"><img src="https://img.shields.io/badge/portfolio-fauzanavidian.my.id-000000?style=flat-square" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-fauzan-avidiansyah/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:fauzanavidian2@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
-<!-- 
-## 📊 Github Stats
 
-  <summary><b>💻 GitHub Profile Stats</b></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/Fauzanavidian/github-readme-stats"><img alt="fauzanavidian's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Fauzanavidian&show_icons=true&count_private=true&theme=algolia" height="193px"/></a>
 <br/>
-  <!-- &nbsp;
-	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Fauzanavidian&langs_count=10&show_icons=true&locale=en&layout=compact&theme=algolia" alt="Fauzanavidian" height="192px"/>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level. -->
-  </p>
-<br/> 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Fauzanavidian/Fauzanavidian/output/github-contribution-grid-snake-dark.svg" alt="Snake animation eating contribution graph" />
+</p>
