@@ -1,5 +1,7 @@
 <h1 align="center">Muhammad Fauzan Avidiansyah</h1>
-<p align="center"><sub>AI/ML Engineer</sub></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&lines=AI%2FML+Engineer;Building+RAG+%26+Multi-Agent+Systems;By+any+means+necessary" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="https://fauzanavidian.my.id"><img src="https://img.shields.io/badge/portfolio-fauzanavidian.my.id-000000?style=flat-square" alt="Portfolio"/></a>
